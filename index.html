@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Buon Natale</title>
+  
+  <!-- Preload hero image -->
+  <link rel="preload" href="https://i.imgur.com/GmDaXs1.jpeg" as="image">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  
+  <!-- ============================================
+       HERO: Fixed full-bleed background
+       ============================================ -->
+  <div class="hero" id="hero" aria-hidden="true">
+    <img 
+      src="https://i.imgur.com/GmDaXs1.jpeg" 
+      alt="" 
+      class="hero__image"
+      loading="eager"
+      fetchpriority="high"
+    >
+  </div>
+
+  <!-- ============================================
+       MAIN SCROLL CONTENT
+       ============================================ -->
+  <main class="content">
+    
+    <!-- Spacer for hero animation -->
+    <div class="spacer" id="spacer" aria-hidden="true"></div>
+    
+    <!-- ============================================
+         GREETING SECTION
+         ============================================ -->
+    <section class="greeting-section" id="greeting-section">
+      <div class="greeting-section__inner">
+        <h1 class="greeting__title" id="title" aria-label="Buon Natale mamma">
+          <!-- Characters injected by JS -->
+        </h1>
+      </div>
+    </section>
+    
+    <!-- ============================================
+         DYNAMIC PHOTO GRID - Scattered Layout
+         ============================================ -->
+    <section class="photo-gallery" id="photo-gallery">
+      <div class="photo-gallery__container">
+        
+        <!-- Image 1: Top left, medium -->
+        <div class="photo-item photo-item--1" data-speed="1.1">
+          <img src="https://i.imgur.com/ujgvWJk.jpeg" alt="Ricordo 1" loading="lazy">
+        </div>
+        
+        <!-- Image 2: Upper right, smaller -->
+        <div class="photo-item photo-item--2" data-speed="0.9">
+          <img src="https://i.imgur.com/92WjU3c.jpeg" alt="Ricordo 2" loading="lazy">
+        </div>
+        
+        <!-- Image 3: Mid left, larger -->
+        <div class="photo-item photo-item--3" data-speed="0.85">
+          <img src="https://i.imgur.com/7NYT1F1.jpeg" alt="Ricordo 3" loading="lazy">
+        </div>
+        
+        <!-- Image 4: Mid right -->
+        <div class="photo-item photo-item--4" data-speed="1.15">
+          <img src="https://i.imgur.com/oE1MkTc.jpeg" alt="Ricordo 4" loading="lazy">
+        </div>
+        
+        <!-- Image 5: Center, feature -->
+        <div class="photo-item photo-item--5" data-speed="0.95">
+          <img src="https://i.imgur.com/G6JufL6.jpeg" alt="Ricordo 5" loading="lazy">
+        </div>
+        
+        <!-- Image 6: Lower left -->
+        <div class="photo-item photo-item--6" data-speed="1.08">
+          <img src="https://i.imgur.com/cUk9WaA.jpeg" alt="Ricordo 6" loading="lazy">
+        </div>
+        
+        <!-- Image 7: Lower right, smaller -->
+        <div class="photo-item photo-item--7" data-speed="0.88">
+          <img src="https://i.imgur.com/8d6hbso.jpeg" alt="Ricordo 7" loading="lazy">
+        </div>
+        
+        <!-- Image 8: Bottom left -->
+        <div class="photo-item photo-item--8" data-speed="1.12">
+          <img src="https://i.imgur.com/obR4hvH.jpeg" alt="Ricordo 8" loading="lazy">
+        </div>
+        
+        <!-- Image 9: Bottom right, final -->
+        <div class="photo-item photo-item--9" data-speed="0.92">
+          <img src="https://i.imgur.com/j0eW9Rc.jpeg" alt="Ricordo 9" loading="lazy">
+        </div>
+        
+      </div>
+    </section>
+    
+    <!-- ============================================
+         MESSAGE SECTION
+         ============================================ -->
+    <section class="message-section" id="message">
+      <div class="message-section__inner">
+        <p class="message-text" id="message-text">
+          <!-- Words will be injected by JS -->
+        </p>
+      </div>
+    </section>
+    
+    <!-- ============================================
+         FINAL SECTION
+         ============================================ -->
+    <section class="final-section" id="final">
+      <div class="final-section__inner">
+        <p class="final-signature" id="final-signature">Con amore,<br>I figli e il marito</p>
+      </div>
+    </section>
+    
+  </main>
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  
+  <!-- Main Script -->
+  <script src="main.js"></script>
+</body>
+</html>
